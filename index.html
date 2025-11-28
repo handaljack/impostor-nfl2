@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impostor NFL Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="setup-page" class="page">
+    <h1>Impostor NFL</h1>
+    <p>Enter player names (comma separated):</p>
+    <input type="text" id="player-names" placeholder="e.g. Alex, Jordan, Sam">
+    <p>Select category:</p>
+    <select id="category">
+      <option value="QB">Quarterback</option>
+      <option value="WR">Wide Receiver</option>
+      <option value="RB">Running Back</option>
+      <option value="DEF">Defense</option>
+      <option value="OFF">Offense (any)</option>
+    </select>
+    <button id="start-game">Assign Roles</button>
+  </div>
+
+  <div id="roles-page" class="page hidden">
+    <h2>Roles & Hints</h2>
+    <div id="player-hints"></div>
+    <button id="next-round">Next</button>
+  </div>
+
+  <div id="round-page" class="page hidden">
+    <h2>Round Starter & Direction</h2>
+    <p id="round-info"></p>
+    <button id="start-round">Start Round</button>
+  </div>
+
+  <div id="results-page" class="page hidden">
+    <h2>Results</h2>
+    <div id="results-info"></div>
+    <button id="restart-game">Play Again</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
